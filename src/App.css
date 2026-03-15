@@ -1,0 +1,449 @@
+/* ============================================
+   BRIDE TO BE - GLOBAL STYLES
+   Luxury Indian Bridal Couture Design System
+============================================ */
+
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant:ital,wght@0,300;0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+/* ============================================
+   COLOR PALETTE
+============================================ */
+:root {
+  /* Primary Colors */
+  --royal-maroon: #7A0C1E;
+  --ivory-silk: #FBF7F2;
+  
+  /* Secondary Colors */
+  --champagne-beige: #EFE4D6;
+  --antique-gold: #C1A35F;
+  
+  /* Text Colors */
+  --deep-charcoal: #2A1E1A;
+  --soft-grey: #6F6762;
+  
+  /* Utility */
+  --white: #FFFFFF;
+  --shadow-light: rgba(122, 12, 30, 0.08);
+  --shadow-medium: rgba(122, 12, 30, 0.15);
+}
+
+/* ============================================
+   RESET & BASE
+============================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--ivory-silk);
+  color: var(--deep-charcoal);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ============================================
+   TYPOGRAPHY
+============================================ */
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  color: var(--deep-charcoal);
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 1.2rem;
+}
+
+h3 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin-bottom: 1rem;
+}
+
+h4 {
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  margin-bottom: 0.8rem;
+}
+
+p {
+  font-size: 1.05rem;
+  color: var(--soft-grey);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.accent-text {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  color: var(--royal-maroon);
+  font-weight: 500;
+}
+
+.subtitle {
+  font-family: 'Cormorant', serif;
+  font-size: 1.3rem;
+  color: var(--soft-grey);
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+/* ============================================
+   BUTTONS
+============================================ */
+.btn {
+  padding: 14px 36px;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Inter', sans-serif;
+  letter-spacing: 0.5px;
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: var(--royal-maroon);
+  color: var(--ivory-silk);
+  box-shadow: 0 4px 12px var(--shadow-light);
+}
+
+.btn-primary:hover {
+  background-color: #5a0916;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px var(--shadow-medium);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--royal-maroon);
+  border: 2px solid var(--royal-maroon);
+}
+
+.btn-secondary:hover {
+  background-color: var(--royal-maroon);
+  color: var(--ivory-silk);
+}
+
+.btn-gold {
+  background-color: var(--antique-gold);
+  color: var(--deep-charcoal);
+}
+
+.btn-gold:hover {
+  background-color: #a68a4f;
+  transform: translateY(-2px);
+}
+
+/* ============================================
+   LAYOUT CONTAINERS
+============================================ */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section {
+  padding: 5rem 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-title h2 {
+  margin-bottom: 0.8rem;
+}
+
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.grid-4 {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* ============================================
+   CARDS
+============================================ */
+.card {
+  background: var(--white);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px var(--shadow-light);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px var(--shadow-medium);
+}
+
+.card-image {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.card-title {
+  font-size: 1.3rem;
+  margin-bottom: 0.6rem;
+  color: var(--deep-charcoal);
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: var(--soft-grey);
+  margin-bottom: 1rem;
+}
+
+/* ============================================
+   DECORATIVE ELEMENTS
+============================================ */
+.divider {
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(to right, var(--royal-maroon), var(--antique-gold));
+  margin: 1.5rem auto;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background-color: var(--champagne-beige);
+  color: var(--deep-charcoal);
+  font-size: 0.85rem;
+  border-radius: 20px;
+  font-weight: 500;
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+.badge-gold {
+  background-color: var(--antique-gold);
+  color: var(--white);
+}
+
+/* ============================================
+   FORMS
+============================================ */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: var(--deep-charcoal);
+  font-size: 0.95rem;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--champagne-beige);
+  border-radius: 2px;
+  font-size: 1rem;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--white);
+  color: var(--deep-charcoal);
+  transition: all 0.3s ease;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: var(--royal-maroon);
+  box-shadow: 0 0 0 3px rgba(122, 12, 30, 0.1);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* ============================================
+   ANIMATIONS
+============================================ */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide-in-left {
+  animation: slideInLeft 0.8s ease-out;
+}
+
+/* ============================================
+   UTILITY CLASSES
+============================================ */
+.text-center {
+  text-align: center;
+}
+
+.text-maroon {
+  color: var(--royal-maroon);
+}
+
+.bg-champagne {
+  background-color: var(--champagne-beige);
+}
+
+.bg-ivory {
+  background-color: var(--ivory-silk);
+}
+
+.mt-1 { margin-top: 1rem; }
+.mt-2 { margin-top: 2rem; }
+.mt-3 { margin-top: 3rem; }
+.mb-1 { margin-bottom: 1rem; }
+.mb-2 { margin-bottom: 2rem; }
+.mb-3 { margin-bottom: 3rem; }
+
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gap-1 { gap: 1rem; }
+.gap-2 { gap: 2rem; }
+
+/* ============================================
+   RESPONSIVE
+============================================ */
+@media (max-width: 768px) {
+  .section {
+    padding: 3rem 0;
+  }
+  
+  .container {
+    padding: 0 1rem;
+  }
+  
+  h1 {
+    font-size: 2.2rem;
+  }
+  
+  h2 {
+    font-size: 1.8rem;
+  }
+  
+  .btn {
+    padding: 12px 28px;
+    font-size: 0.95rem;
+  }
+  
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================
+   LOADING STATES
+============================================ */
+.skeleton {
+  background: linear-gradient(90deg, var(--champagne-beige) 25%, var(--ivory-silk) 50%, var(--champagne-beige) 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+  border-radius: 4px;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* ============================================
+   SCROLLBAR STYLING
+============================================ */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ivory-silk);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--antique-gold);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--royal-maroon);
+}

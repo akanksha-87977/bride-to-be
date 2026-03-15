@@ -1,0 +1,247 @@
+.boutiques {
+  min-height: 100vh;
+  background-color: var(--ivory-silk);
+}
+
+.boutiques-header {
+  background: linear-gradient(135deg, var(--champagne-beige), var(--ivory-silk));
+  padding: var(--spacing-xl) 0 var(--spacing-lg);
+  text-align: center;
+}
+
+.boutiques-title {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  margin-bottom: var(--spacing-sm);
+}
+
+.boutiques-description {
+  font-size: 1.125rem;
+  color: var(--soft-grey);
+}
+
+/* Search Section */
+.search-section {
+  margin-top: calc(var(--spacing-lg) * -1);
+  position: relative;
+  z-index: 10;
+}
+
+.search-card {
+  padding: var(--spacing-md);
+}
+
+.search-controls {
+  display: flex;
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+.search-box {
+  flex: 1;
+  position: relative;
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--soft-grey);
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.875rem 1rem 0.875rem 3rem;
+  border: 1px solid var(--champagne-beige);
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  background-color: var(--ivory-silk);
+  transition: var(--transition-smooth);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--royal-maroon);
+}
+
+.filter-select,
+.sort-select {
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--champagne-beige);
+  border-radius: var(--radius-md);
+  background-color: var(--ivory-silk);
+  color: var(--deep-charcoal);
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.filter-select:focus,
+.sort-select:focus {
+  outline: none;
+  border-color: var(--royal-maroon);
+}
+
+/* Results */
+.results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.results-header h2 {
+  font-size: 1.5rem;
+  color: var(--deep-charcoal);
+}
+
+/* Boutiques Grid */
+.boutiques-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.boutique-card {
+  overflow: hidden;
+}
+
+.boutique-image {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+  background-color: var(--champagne-beige);
+}
+
+.boutique-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--transition-smooth);
+}
+
+.boutique-card:hover .boutique-image img {
+  transform: scale(1.1);
+}
+
+.verified-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background-color: var(--royal-maroon);
+  color: var(--ivory-silk);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.boutique-content {
+  padding: var(--spacing-md);
+}
+
+.boutique-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: var(--spacing-xs);
+}
+
+.boutique-header h3 {
+  font-size: 1.25rem;
+  color: var(--deep-charcoal);
+}
+
+.boutique-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--antique-gold);
+  font-weight: 600;
+}
+
+.boutique-rating .reviews {
+  color: var(--soft-grey);
+  font-weight: 400;
+  font-size: 0.875rem;
+}
+
+.boutique-specialization {
+  color: var(--royal-maroon);
+  font-size: 0.9rem;
+  margin-bottom: var(--spacing-sm);
+  font-weight: 500;
+}
+
+.boutique-location {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--soft-grey);
+  font-size: 0.9rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.boutique-location svg {
+  color: var(--antique-gold);
+}
+
+.distance {
+  margin-left: auto;
+  color: var(--deep-charcoal);
+  font-weight: 600;
+}
+
+.boutique-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.icon-action-btn {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--champagne-beige);
+  border: none;
+  border-radius: var(--radius-md);
+  color: var(--royal-maroon);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.icon-action-btn:hover {
+  background-color: var(--royal-maroon);
+  color: var(--ivory-silk);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .search-controls {
+    flex-direction: column;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .filter-select {
+    width: 100%;
+  }
+
+  .results-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+  }
+
+  .sort-select {
+    width: 100%;
+  }
+
+  .boutiques-grid {
+    grid-template-columns: 1fr;
+  }
+}

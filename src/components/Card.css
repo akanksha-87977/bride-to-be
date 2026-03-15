@@ -1,0 +1,28 @@
+.card {
+  background-color: var(--ivory-silk);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: var(--transition-smooth);
+}
+
+.card-default {
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--champagne-beige);
+}
+
+.card-elevated {
+  box-shadow: var(--shadow-md);
+}
+
+.card-bordered {
+  border: 2px solid var(--antique-gold);
+}
+
+.card-hoverable {
+  cursor: pointer;
+}
+
+.card-hoverable:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}

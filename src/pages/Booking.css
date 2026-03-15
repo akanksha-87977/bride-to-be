@@ -1,0 +1,341 @@
+.booking {
+  min-height: 100vh;
+  background-color: var(--ivory-silk);
+}
+
+.booking-header {
+  background: linear-gradient(135deg, var(--champagne-beige), var(--ivory-silk));
+  padding: var(--spacing-xl) 0 var(--spacing-lg);
+  text-align: center;
+}
+
+.booking-title {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  margin-bottom: var(--spacing-sm);
+}
+
+.booking-description {
+  font-size: 1.125rem;
+  color: var(--soft-grey);
+}
+
+/* Progress Steps */
+.progress-section {
+  padding: var(--spacing-lg) 0;
+  background-color: var(--ivory-silk);
+}
+
+.progress-steps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.progress-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--soft-grey);
+}
+
+.progress-step.active {
+  color: var(--royal-maroon);
+}
+
+.step-number {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--champagne-beige);
+  color: var(--soft-grey);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  transition: var(--transition-smooth);
+}
+
+.progress-step.active .step-number {
+  background-color: var(--royal-maroon);
+  color: var(--ivory-silk);
+}
+
+.progress-line {
+  width: 100px;
+  height: 2px;
+  background-color: var(--champagne-beige);
+  margin: 0 1rem;
+}
+
+/* Booking Grid */
+.booking-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: var(--spacing-xl);
+}
+
+/* Boutique Info Card */
+.boutique-info-card {
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+}
+
+.boutique-info-image {
+  height: 200px;
+  overflow: hidden;
+}
+
+.boutique-info-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.boutique-info-content {
+  padding: var(--spacing-md);
+}
+
+.boutique-info-content h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+  color: var(--deep-charcoal);
+}
+
+.boutique-info-content > p {
+  color: var(--soft-grey);
+  margin-bottom: var(--spacing-md);
+}
+
+.info-items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--soft-grey);
+  font-size: 0.95rem;
+}
+
+.info-item svg {
+  color: var(--antique-gold);
+}
+
+/* Booking Form */
+.booking-form-card {
+  padding: var(--spacing-xl);
+}
+
+.form-title {
+  font-size: 2rem;
+  margin-bottom: var(--spacing-lg);
+  color: var(--deep-charcoal);
+}
+
+.form-section {
+  margin-bottom: var(--spacing-lg);
+}
+
+.form-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: var(--deep-charcoal);
+  margin-bottom: var(--spacing-sm);
+}
+
+.form-label svg {
+  color: var(--royal-maroon);
+}
+
+.date-grid,
+.time-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: var(--spacing-sm);
+}
+
+.date-btn,
+.time-btn {
+  padding: 1rem;
+  border: 2px solid var(--champagne-beige);
+  background-color: var(--ivory-silk);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  color: var(--deep-charcoal);
+}
+
+.date-btn:hover,
+.time-btn:hover {
+  border-color: var(--royal-maroon);
+  background-color: var(--champagne-beige);
+}
+
+.date-btn.selected,
+.time-btn.selected {
+  border-color: var(--royal-maroon);
+  background-color: var(--royal-maroon);
+  color: var(--ivory-silk);
+}
+
+.form-group {
+  margin-bottom: var(--spacing-md);
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: 0.875rem;
+  border: 1px solid var(--champagne-beige);
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  background-color: var(--ivory-silk);
+  transition: var(--transition-smooth);
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: var(--royal-maroon);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-lg);
+}
+
+.form-actions button {
+  flex: 1;
+}
+
+.full-width {
+  width: 100%;
+}
+
+/* Confirmation */
+.confirmation-card {
+  padding: var(--spacing-2xl);
+  text-align: center;
+}
+
+.confirmation-icon {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto var(--spacing-lg);
+  background: linear-gradient(135deg, var(--royal-maroon), #5a0916);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ivory-silk);
+}
+
+.confirmation-card h2 {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-md);
+  color: var(--royal-maroon);
+}
+
+.confirmation-message {
+  font-size: 1.125rem;
+  margin-bottom: var(--spacing-xl);
+  color: var(--soft-grey);
+}
+
+.confirmation-details {
+  background-color: var(--champagne-beige);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  text-align: left;
+}
+
+.detail-item svg {
+  color: var(--royal-maroon);
+}
+
+.detail-item > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.detail-label {
+  font-size: 0.85rem;
+  color: var(--soft-grey);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-value {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--deep-charcoal);
+}
+
+.confirmation-actions {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .booking-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .boutique-info-card {
+    position: static;
+  }
+
+  .progress-steps {
+    flex-direction: column;
+  }
+
+  .progress-line {
+    width: 2px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 640px) {
+  .date-grid,
+  .time-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .confirmation-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+}
